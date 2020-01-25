@@ -8,5 +8,11 @@ Vamos a crear al administrador de nuestra página web. Para ello, abriremos la c
 
 `python manage.py createsuperuser`
 
+Consejo: llamar al nombre y a la password de la misma forma, por ejemplo:
+
+name:'admin_irene' 
+
+password: 'admin_irene'
+
 `python manage.py runserver`
 
