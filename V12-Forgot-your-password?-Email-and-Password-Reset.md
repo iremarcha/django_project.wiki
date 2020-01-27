@@ -3,7 +3,7 @@ New urls on _**urls.py**_:
 * password-reset/done
 * password-reset-confirm/<uidb64>/<token>/
 
-Nuevos archivos html en _users>templates>users_:
+Nuevos archivos html en **_users>templates>users_**:
 * _password_reset.html_, copiar de login.html
 * _password_reset_done.html_, copiar de logout.html
 * _password_reset_confirm.html_, copiar de password-reset.html
