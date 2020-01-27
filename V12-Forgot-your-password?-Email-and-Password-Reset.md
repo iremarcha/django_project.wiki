@@ -11,4 +11,4 @@ Nuevos archivos html en _users>templates>users_:
 
 En _**settings.py**_ añadir: `EMAIL_BACKEND`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_USE_TLS`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`
 
-En _login.html_: añadir forgot password?
+En **_login.html_**: añadir forgot password?
