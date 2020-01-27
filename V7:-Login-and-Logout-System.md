@@ -1,5 +1,3 @@
-V7: Login and Logout System
-
 En _django_project>urls.py_: importar las views de django.contrib.auth y crear 2 paths, el de login y el de logout.
 
 En _users>templates>users>login.html_: copiamos el contenido del _register.html_
